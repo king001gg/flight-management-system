@@ -1,0 +1,69 @@
+### Java / Maven ###
+target/
+*.class
+*.jar
+*.war
+*.ear
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Node.js / Vite ###
+node_modules/
+dist/
+*.local
+.vite/
+
+### Runtime data & databases ###
+data/
+*.db
+*.mv.db
+*.trace.db
+flight_system.db
+
+### Secrets (请勿提交到 Git) ###
+*-secret.properties
+application-secret.properties
+application-secret.yml
+.env
+.env.*
+!.env.example
+
+### Logs ###
+*.log
+logs/
+
+### Legacy Swing artifacts ###
+lib/
+
+### IntelliJ IDEA ###
+.idea/
+out/
+*.iml
+*.ipr
+*.iws
+.kotlin
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
